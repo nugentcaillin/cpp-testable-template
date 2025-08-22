@@ -3,8 +3,6 @@ cmake_minimum_required(VERSION 3.15)
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-# g++ 11.4.0 packaged with github runner does not work with asan
-set(CMAKE_CXX_COMPILER g++-12) 
 
 # Default variables
 if (NOT DEFINED BUILD_TESTS)
